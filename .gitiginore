@@ -1,0 +1,373 @@
+# AI Fitness Assistant - Git Ignore File
+
+# ====================
+# ENVIRONMENT & SECRETS
+# ====================
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.staging
+.env.production
+.env.test
+
+# API keys and secrets
+secrets/
+config/secrets.json
+*.key
+*.pem
+*.crt
+
+# ====================
+# PYTHON
+# ====================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+fitness-assistant-env/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ====================
+# NODE.JS
+# ====================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# ====================
+# AUDIO & MEDIA FILES
+# ====================
+
+# Generated audio files
+audio_outputs/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+
+# Temporary audio files
+temp_audio/
+audio_cache/
+*.tmp.wav
+*.temp.mp3
+
+# ====================
+# DATA & LOGS
+# ====================
+
+# Log files
+logs/
+*.log
+*.log.*
+log/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Data cache
+cache/
+.cache/
+data_cache/
+
+# Temporary data files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# User data (for privacy)
+user_data/
+personal_data/
+
+# ====================
+# DEVELOPMENT TOOLS
+# ====================
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ====================
+# TESTING & DEBUGGING
+# ====================
+
+# Test artifacts
+test_outputs/
+test_results/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Debug files
+debug/
+debug_output/
+*.debug
+
+# Profiling data
+*.prof
+
+# ====================
+# DOCUMENTATION
+# ====================
+
+# Generated documentation
+docs/_build/
+docs/build/
+site/
+
+# PlantUML generated files
+*.png
+*.svg
+docs/*.png
+docs/*.svg
+
+# ====================
+# DEPLOYMENT
+# ====================
+
+# Docker
+.dockerignore
+Dockerfile.dev
+docker-compose.override.yml
+
+# Kubernetes
+*.yaml.local
+*.yml.local
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# ====================
+# AI/ML MODELS
+# ====================
+
+# Model files (if you cache any)
+models/
+*.model
+*.pkl
+*.joblib
+*.h5
+*.pb
+
+# Training data
+training_data/
+datasets/
+
+# ====================
+# MONITORING & ANALYTICS
+# ====================
+
+# Performance monitoring
+performance_logs/
+metrics/
+traces/
+
+# Analytics data
+analytics/
+events/
+
+# ====================
+# BACKUP FILES
+# ====================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+.backup/
+backups/
+
+# ====================
+# PROJECT SPECIFIC
+# ====================
+
+# Configuration overrides
+config/local.json
+config/development.json
+config/production.json
+
+# Runtime generated files
+runtime/
+pid/
+
+# WebSocket connection files
+*.sock
+
+# SSL certificates (if any)
+ssl/
+certs/
+*.crt
+*.key
+*.pem
+
+# Migration files (future database migrations)
+migrations/versions/
+
+# ====================
+# HACKATHON SPECIFIC
+# ====================
+
+# Demo assets (if large)
+demo_videos/
+demo_recordings/
+
+# Submission files
+submission/
+hackathon_submission.zip
+
+# Presentation materials
+presentation/
+slides/
+*.pptx
+*.ppt
+
+# ====================
+# FUTURE EXTENSIONS
+# ====================
+
+# Mobile app builds (if you add React Native/Flutter)
+android/
+ios/
+*.apk
+*.ipa
+
+# Web build files (if you add a web interface)
+build/
+dist/
+public/build/
+
+# ====================
+# SECURITY SCANNING
+# ====================
+
+# Security scan results
+security_reports/
+vulnerability_reports/
+*.sarif
+
+# Dependency vulnerability files
+.snyk

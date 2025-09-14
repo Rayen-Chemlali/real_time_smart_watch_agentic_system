@@ -1,0 +1,101 @@
+{
+  "system": {
+    "name": "AI Fitness Assistant",
+    "version": "1.0.0-demo",
+    "environment": "development"
+  },
+  "websocket": {
+    "host": "localhost",
+    "port": 8765,
+    "ping_interval": 20,
+    "ping_timeout": 10,
+    "max_connections": 10
+  },
+  "agents": {
+    "health_monitor": {
+      "enabled": true,
+      "danger_thresholds": {
+        "heart_rate_max": 185,
+        "heart_rate_min": 50,
+        "blood_oxygen_min": 90,
+        "temperature_max": 39.0,
+        "stress_level_max": 9
+      },
+      "alert_cooldowns": {
+        "heart_rate_high": 30,
+        "heart_rate_low": 60,
+        "oxygen_low": 45,
+        "temperature_high": 120,
+        "stress_high": 180
+      }
+    },
+    "progress_tracker": {
+      "enabled": true,
+      "update_interval": 240,
+      "milestones": {
+        "calories": [50, 100, 150, 200, 300, 500, 750, 1000],
+        "steps": [1000, 2500, 5000, 7500, 10000, 15000, 20000],
+        "distance": [1000, 2000, 5000, 10000, 15000]
+      }
+    },
+    "context_analyzer": {
+      "enabled": true,
+      "insight_interval": 300,
+      "min_historical_data": 3,
+      "max_historical_data": 100
+    }
+  },
+  "personas": {
+    "available": ["strict", "calm", "energetic"],
+    "default": "energetic",
+    "voices": {
+      "strict": {
+        "name": "James-PlayAI",
+        "pitch": 0.8,
+        "speed": 1.1,
+        "emphasis": "strong",
+        "vocabulary": ["must", "should", "focus", "discipline", "push harder", "maintain"]
+      },
+      "calm": {
+        "name": "Aaliyah-PlayAI",
+        "pitch": 1.0,
+        "speed": 0.9,
+        "emphasis": "soft",
+        "vocabulary": ["gently", "breathe", "mindfully", "peacefully", "take your time", "relax"]
+      },
+      "energetic": {
+        "name": "Michael-PlayAI",
+        "pitch": 1.2,
+        "speed": 1.2,
+        "emphasis": "excited",
+        "vocabulary": ["amazing", "incredible", "crushing it", "fantastic", "WOW", "awesome"]
+      }
+    }
+  },
+  "tts": {
+    "provider": "groq",
+    "model": "playai-tts",
+    "response_format": "wav",
+    "enable_emotion": true,
+    "output_directory": "audio_outputs"
+  },
+  "llm": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "max_tokens": 100,
+    "temperature": 0.7,
+    "system_prompt": "You are a fitness coach AI assistant. Generate concise, motivational, and contextually appropriate messages for fitness enthusiasts. Keep responses under 50 words."
+  },
+  "data": {
+    "sample_data_file": "data/sample_smartwatch_data.json",
+    "historical_data_file": "data/historical_workouts.json",
+    "max_session_data": 1000,
+    "data_validation": true
+  },
+  "demo": {
+    "simulation_interval": 3,
+    "auto_persona_change": true,
+    "enable_audio_playback": false,
+    "log_level": "INFO"
+  }
+}

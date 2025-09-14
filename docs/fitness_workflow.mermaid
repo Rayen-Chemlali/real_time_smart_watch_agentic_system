@@ -1,0 +1,50 @@
+graph TB
+    A[Smartwatch] -->|Real-time Data| B[WebSocket Server]
+    B --> C[Data Validator]
+    C --> D[Data Processor]
+    
+    D --> E[Health Monitor Agent]
+    D --> F[Progress Tracker Agent]
+    D --> G[Context Analyzer Agent]
+    
+    E -->|Danger Detection| H[Alert Generator]
+    F -->|Progress Updates| I[Motivation Generator]
+    G -->|Context Analysis| J[Personalized Feedback]
+    
+    H --> K[Persona Injector]
+    I --> K
+    J --> K
+    
+    K --> L[Text-to-Speech Engine]
+    L --> M[Audio Output to User]
+    
+    N[User Preferences] --> K
+    O[Historical Data] --> G
+    P[Workout Context] --> G
+    
+    subgraph "Data Sources"
+        A
+        N
+        O
+        P
+    end
+    
+    subgraph "Processing Layer"
+        C
+        D
+        E
+        F
+        G
+    end
+    
+    subgraph "Intelligence Layer"
+        H
+        I
+        J
+        K
+    end
+    
+    subgraph "Output Layer"
+        L
+        M
+    end
